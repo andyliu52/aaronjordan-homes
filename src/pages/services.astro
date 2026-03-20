@@ -1,0 +1,94 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+
+const services = [
+  {
+    title: 'Custom Home Building',
+    description: 'We manage every phase of your new custom home — from lot analysis and architectural design through construction management and final walkthrough. Your home, built from scratch, designed around how you live.',
+    details: [
+      'Lot evaluation and acquisition support',
+      'Architectural design coordination',
+      'Permit and HOA navigation',
+      'Construction management',
+      'Finish and fixture selection guidance',
+      'Final walkthrough and punch-list',
+    ],
+  },
+  {
+    title: 'Home Remodeling & Renovation',
+    description: 'From a kitchen transformation to a whole-home renovation, we bring the same level of craft and project management to remodels that we bring to new builds.',
+    details: [
+      'Kitchen remodels',
+      'Master suite and bathroom renovations',
+      'Room additions',
+      'Whole-home renovations',
+      'Outdoor living spaces',
+      'Interior finish upgrades',
+    ],
+  },
+  {
+    title: 'Design Consultation',
+    description: 'Not ready to build yet? We offer design consultations to help you develop your vision — floor plans, budget framing, finish palettes — so you\'re ready to move fast when the time comes.',
+    details: [
+      'Floor plan review and feedback',
+      'Budget framing and phasing',
+      'Finish and material selection',
+      'Lot assessment',
+      'Builder vs. custom home comparison',
+      'Timeline and process overview',
+    ],
+  },
+];
+---
+
+<Layout
+  title="Custom Home Building & Remodeling Services | Aaron Jordan Homes"
+  description="Aaron Jordan Homes offers custom home building, remodeling, and design consultation services across Rockwall County, TX. Call (972) 528-5668."
+>
+  <Nav />
+  <main class="pt-24">
+    <section class="py-20 border-b border-white/10" style="background-color: var(--color-dark-light)">
+      <div class="max-w-4xl mx-auto px-6">
+        <p class="text-sm uppercase tracking-widest mb-4 font-semibold" style="color: var(--color-brown-500)">What We Offer</p>
+        <h1 class="text-4xl md:text-6xl font-bold text-white mb-6" style="font-family: var(--font-display)">Our Services</h1>
+        <p class="text-xl text-white/70 leading-relaxed max-w-3xl">
+          From ground-up custom builds to full kitchen remodels, every project gets Aaron's personal attention and the same standard of craft.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-20" style="background-color: var(--color-dark)">
+      <div class="max-w-4xl mx-auto px-6 space-y-16">
+        {services.map(service => (
+          <div class="rounded-2xl p-10 border border-white/10" style="background-color: var(--color-dark-light)">
+            <h2 class="text-3xl font-bold text-white mb-4" style="font-family: var(--font-display)">{service.title}</h2>
+            <p class="text-white/60 leading-relaxed mb-8">{service.description}</p>
+            <ul class="grid sm:grid-cols-2 gap-3">
+              {service.details.map(d => (
+                <li class="flex items-start gap-3 text-white/70 text-sm">
+                  <svg class="w-4 h-4 mt-0.5 shrink-0" style="color: var(--color-brown-500)" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                  </svg>
+                  {d}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="py-20 border-t border-white/10" style="background-color: var(--color-dark-light)">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold text-white mb-4" style="font-family: var(--font-display)">Let's Talk About Your Project</h2>
+        <p class="text-white/60 mb-8">Schedule a free consultation — no pressure, just a conversation about your vision.</p>
+        <a href="/contact" class="inline-flex items-center justify-center text-white font-semibold px-8 py-4 rounded" style="background-color: var(--color-brown-600)">
+          Book a Free Consultation
+        </a>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>

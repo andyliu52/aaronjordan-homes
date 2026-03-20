@@ -1,0 +1,111 @@
+---
+import CalendlyEmbed from './CalendlyEmbed.astro';
+
+interface Props {
+  city: string;
+  county: string;
+  services: string[];
+  intro: string;
+  neighborhoods?: string;
+  faqs: Array<{ q: string; a: string }>;
+}
+
+const { city, county, services, intro, neighborhoods, faqs } = Astro.props;
+---
+
+<main class="pt-24">
+  <!-- Hero -->
+  <section class="py-20 border-b border-white/10" style="background-color: var(--color-dark-light)">
+    <div class="max-w-4xl mx-auto px-6">
+      <p class="text-sm uppercase tracking-widest mb-4 font-semibold" style="color: var(--color-brown-500)">{county}, TX</p>
+      <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight" style="font-family: var(--font-display)">
+        Custom Home Builder in {city}, TX
+      </h1>
+      <p class="text-xl text-white/70 leading-relaxed mb-8 max-w-3xl">{intro}</p>
+      <a
+        href="/contact"
+        class="inline-flex items-center justify-center text-white font-semibold text-base px-8 py-4 rounded transition-colors"
+        style="background-color: var(--color-brown-600)"
+      >
+        Schedule a Free Consultation
+      </a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="py-16" style="background-color: var(--color-dark)">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-white mb-8" style="font-family: var(--font-display)">Services in {city}, TX</h2>
+      <ul class="grid sm:grid-cols-2 gap-4">
+        {services.map(s => (
+          <li class="flex items-start gap-3 text-white/70">
+            <svg class="w-5 h-5 mt-0.5 shrink-0" style="color: var(--color-brown-500)" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+            </svg>
+            <span>{s}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Why Aaron Jordan -->
+  <section class="py-16 border-t border-white/10" style="background-color: var(--color-dark-light)">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-white mb-6" style="font-family: var(--font-display)">Why Aaron Jordan Homes?</h2>
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div class="rounded-xl p-6 border border-white/10" style="background-color: var(--color-dark)">
+          <h3 class="font-bold text-white mb-2">Local Expertise</h3>
+          <p class="text-white/60 text-sm">We've built across {county} for years and know local permitting, HOA requirements, and the best lots firsthand.</p>
+        </div>
+        <div class="rounded-xl p-6 border border-white/10" style="background-color: var(--color-dark)">
+          <h3 class="font-bold text-white mb-2">Proven Track Record</h3>
+          <p class="text-white/60 text-sm">12 years under Rick Shipley Homes and recognized by D Home as one of DFW's Best Builders.</p>
+        </div>
+        <div class="rounded-xl p-6 border border-white/10" style="background-color: var(--color-dark)">
+          <h3 class="font-bold text-white mb-2">Transparent Process</h3>
+          <p class="text-white/60 text-sm">No surprises. Regular updates, open-book budgeting, and a clearly defined build timeline from day one.</p>
+        </div>
+        <div class="rounded-xl p-6 border border-white/10" style="background-color: var(--color-dark)">
+          <h3 class="font-bold text-white mb-2">Craft First</h3>
+          <p class="text-white/60 text-sm">Every home reflects Aaron's personal standards — built to last, finished to impress, and designed around your life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {neighborhoods && (
+    <section class="py-16 border-t border-white/10" style="background-color: var(--color-dark)">
+      <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-3xl font-bold text-white mb-4" style="font-family: var(--font-display)">Neighborhoods in {city}</h2>
+        <p class="text-white/60 leading-relaxed">{neighborhoods}</p>
+      </div>
+    </section>
+  )}
+
+  <!-- FAQ -->
+  <section class="py-16 border-t border-white/10" style="background-color: var(--color-dark-light)">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-white mb-10" style="font-family: var(--font-display)">Frequently Asked Questions</h2>
+      <div class="space-y-6">
+        {faqs.map(faq => (
+          <div class="rounded-xl p-6 border border-white/10" style="background-color: var(--color-dark)">
+            <h3 class="font-bold text-white mb-3">{faq.q}</h3>
+            <p class="text-white/60 text-sm leading-relaxed">{faq.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + Calendly -->
+  <section class="py-20 border-t border-white/10" style="background-color: var(--color-dark)">
+    <div class="max-w-4xl mx-auto px-6 text-center mb-10">
+      <h2 class="text-3xl font-bold text-white mb-4" style="font-family: var(--font-display)">Ready to Build in {city}?</h2>
+      <p class="text-white/60 mb-8">Schedule a free consultation and let's talk about your project.</p>
+    </div>
+    <div class="max-w-3xl mx-auto px-6">
+      <CalendlyEmbed />
+    </div>
+  </section>
+</main>

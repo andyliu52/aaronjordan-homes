@@ -1,0 +1,126 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+
+const steps = [
+  {
+    number: '01',
+    title: 'Discovery & Vision',
+    duration: '1–2 weeks',
+    description: 'We start with a no-pressure consultation to understand your vision, lifestyle, and budget. We\'ll talk through lot options, floor plan preferences, and timeline expectations. This is where we determine whether we\'re the right fit for each other.',
+    bullets: [
+      'Initial consultation (30–60 min)',
+      'Lot walk and evaluation',
+      'Rough budget framing',
+      'Introduction to our process and team',
+    ],
+  },
+  {
+    number: '02',
+    title: 'Design & Selections',
+    duration: '4–12 weeks',
+    description: 'We coordinate with architects and design partners to develop your floor plans, exterior elevations, and interior selections. Every finish — flooring, cabinetry, countertops, fixtures, roofing, stone — is selected during this phase to lock in your budget.',
+    bullets: [
+      'Architectural plan development',
+      'Interior and exterior design',
+      'Material and finish selections',
+      'Final project budget sign-off',
+    ],
+  },
+  {
+    number: '03',
+    title: 'Pre-Construction',
+    duration: '4–8 weeks',
+    description: 'Before breaking ground, we handle all permitting, HOA approvals, and subcontractor scheduling. We establish a clear construction timeline and communication cadence so you always know what\'s next.',
+    bullets: [
+      'Building permits and HOA submittals',
+      'Subcontractor scheduling',
+      'Construction timeline locked in',
+      'Pre-construction meeting with Aaron',
+    ],
+  },
+  {
+    number: '04',
+    title: 'Construction',
+    duration: '6–12 months (custom home)',
+    description: 'You\'ll receive regular progress updates and have site access throughout the build. Aaron is on-site frequently and personally reviews quality at each phase milestone — foundation, framing, rough-ins, drywall, finishes.',
+    bullets: [
+      'Regular progress photo updates',
+      'Phase-by-phase quality inspections',
+      'Open communication and direct access to Aaron',
+      'Change order transparency',
+    ],
+  },
+  {
+    number: '05',
+    title: 'Final Walkthrough & Handoff',
+    duration: '1–2 weeks',
+    description: 'We walk the finished home together, document any punch-list items, and complete them before you move in. You\'ll receive all warranties, manuals, and contact information for every system in your home.',
+    bullets: [
+      'Thorough final walkthrough',
+      'Punch-list completion',
+      'Warranty documentation',
+      'Keys in hand — welcome home',
+    ],
+  },
+];
+---
+
+<Layout
+  title="Our Build Process | Aaron Jordan Homes — Rockwall County, TX"
+  description="See how Aaron Jordan Homes manages your custom home project from first consultation through final walkthrough. Transparent, hands-on, and built around you."
+>
+  <Nav />
+  <main class="pt-24">
+    <section class="py-20 border-b border-white/10" style="background-color: var(--color-dark-light)">
+      <div class="max-w-4xl mx-auto px-6">
+        <p class="text-sm uppercase tracking-widest mb-4 font-semibold" style="color: var(--color-brown-500)">How It Works</p>
+        <h1 class="text-4xl md:text-6xl font-bold text-white mb-6" style="font-family: var(--font-display)">Our Build Process</h1>
+        <p class="text-xl text-white/70 leading-relaxed max-w-3xl">
+          No surprises. Every project follows a clear, proven process with Aaron personally involved at every step.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-20" style="background-color: var(--color-dark)">
+      <div class="max-w-4xl mx-auto px-6 space-y-12">
+        {steps.map(step => (
+          <div class="rounded-2xl p-10 border border-white/10" style="background-color: var(--color-dark-light)">
+            <div class="flex items-start gap-6">
+              <span class="text-5xl font-bold shrink-0" style={`color: var(--color-brown-600); font-family: var(--font-display); opacity: 0.5`}>{step.number}</span>
+              <div class="flex-1">
+                <div class="flex flex-wrap items-center gap-4 mb-4">
+                  <h2 class="text-2xl font-bold text-white" style="font-family: var(--font-display)">{step.title}</h2>
+                  <span class="text-xs text-white/40 border border-white/20 px-3 py-1 rounded-full">{step.duration}</span>
+                </div>
+                <p class="text-white/60 leading-relaxed mb-6">{step.description}</p>
+                <ul class="space-y-2">
+                  {step.bullets.map(b => (
+                    <li class="flex items-start gap-3 text-white/70 text-sm">
+                      <svg class="w-4 h-4 mt-0.5 shrink-0" style="color: var(--color-brown-500)" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                      </svg>
+                      {b}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="py-20 border-t border-white/10" style="background-color: var(--color-dark-light)">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold text-white mb-4" style="font-family: var(--font-display)">Ready to Get Started?</h2>
+        <p class="text-white/60 mb-8">Book a free consultation and let's walk through the process together.</p>
+        <a href="/contact" class="inline-flex items-center justify-center text-white font-semibold px-8 py-4 rounded" style="background-color: var(--color-brown-600)">
+          Schedule a Free Consultation
+        </a>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>

@@ -1,0 +1,45 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import CityLanding from '../../components/CityLanding.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout
+  title="Custom Home Builder in McClendon-Chisholm, TX | Aaron Jordan Homes"
+  description="Luxury custom home construction in McClendon-Chisholm, TX. Estate lots, privacy, and DFW access. Aaron Jordan Homes. Call (972) 528-5668."
+  keywords="custom home builder McClendon-Chisholm TX, estate homes McClendon Chisholm, rural custom homes Rockwall County TX"
+>
+  <Nav />
+  <CityLanding
+    city="McClendon-Chisholm"
+    county="Rockwall County"
+    intro="McClendon-Chisholm is one of the most unique communities in Rockwall County — a small, quiet town with large estate lots, genuine rural character, and a tight-knit community feel. For families who want space, privacy, and a custom home built to estate standards without the HOA constraints of larger communities, McClendon-Chisholm is exceptional. Aaron Jordan Homes builds throughout this area."
+    neighborhoods="McClendon-Chisholm is characterized by larger rural tracts and semi-rural neighborhoods with minimal deed restrictions. Many properties here range from 1–10+ acres, offering the space to build a true estate home, shop, guest house, or equestrian facility alongside the main residence."
+    services={[
+      'Estate custom home building in McClendon-Chisholm, TX',
+      'Acreage and rural home construction',
+      'Garage, shop, and accessory structures',
+      'Custom home additions',
+      'Whole-home renovation',
+      'Kitchen and bath remodeling',
+      'Outdoor living and equestrian-friendly design',
+      'Design and budget consultation',
+    ]}
+    faqs={[
+      {
+        q: 'What makes McClendon-Chisholm a good place to build a custom home?',
+        a: 'McClendon-Chisholm offers large lot sizes, minimal HOA restrictions, and a peaceful rural character that\'s increasingly rare in the DFW area. It\'s an excellent choice for buyers who want space to breathe — whether that\'s room for a shop, a pool, horses, or simply privacy.',
+      },
+      {
+        q: 'Do homes in McClendon-Chisholm use well and septic systems?',
+        a: 'Many do, yes. Aaron has significant experience building on properties with well water and septic systems throughout rural Rockwall County. We coordinate with licensed well and septic contractors and factor these systems into your project plan from the start.',
+      },
+      {
+        q: 'Which school district serves McClendon-Chisholm, TX?',
+        a: 'McClendon-Chisholm is primarily served by Rockwall ISD, one of the highest-rated school districts in Texas — a major draw for families relocating to the area.',
+      },
+    ]}
+  />
+  <Footer />
+</Layout>

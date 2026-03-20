@@ -1,0 +1,45 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import CityLanding from '../../components/CityLanding.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout
+  title="Custom Home Builder in Rockwall, TX | Aaron Jordan Homes"
+  description="Aaron Jordan Homes builds luxury custom homes and remodels in Rockwall, TX. Local expertise, D Home's Best Builder. Call (972) 528-5668 for a free consultation."
+  keywords="custom home builder Rockwall TX, luxury homes Rockwall, home remodeling Rockwall TX, new home construction Rockwall, Rockwall TX builder"
+>
+  <Nav />
+  <CityLanding
+    city="Rockwall"
+    county="Rockwall County"
+    intro="Rockwall, TX is the jewel of Rockwall County — a lakeside city with top-rated schools, vibrant downtown, and some of the most desirable residential land in the DFW Metroplex. Aaron Jordan Homes has built and remodeled homes throughout Rockwall, from established neighborhoods near the lake to new developments east of town."
+    neighborhoods="We build throughout Rockwall's premier neighborhoods including Chandler Creek, Ridgeview, Heath Golf & Yacht Club-adjacent communities, and lakeside lots along Lake Ray Hubbard. Whether you're on a wooded acre lot or a community with HOA design standards, we know Rockwall's permitting process and neighborhood requirements inside and out."
+    services={[
+      'Custom home building in Rockwall, TX',
+      'Lakefront home design and construction',
+      'Kitchen and bathroom remodeling',
+      'Home additions and room expansions',
+      'Master suite renovations',
+      'Outdoor living and covered patios',
+      'Whole-home renovation',
+      'Design consultation and budget planning',
+    ]}
+    faqs={[
+      {
+        q: 'How long does it take to build a custom home in Rockwall, TX?',
+        a: 'Most custom homes in Rockwall take 9–14 months from design completion through final walkthrough. Timeline depends on home size, complexity, and permit processing times with the City of Rockwall. We provide a detailed schedule before breaking ground.',
+      },
+      {
+        q: 'Do you work with HOAs in Rockwall neighborhoods?',
+        a: 'Yes. Many Rockwall neighborhoods have architectural review boards and HOA design standards. We\'ve worked with most of the major HOAs in Rockwall and know how to navigate design approval while maximizing what\'s possible for your home.',
+      },
+      {
+        q: 'Can you help me find a lot in Rockwall to build on?',
+        a: 'Absolutely. Aaron has extensive relationships with local real estate professionals and can help you evaluate lots for buildability, drainage, setbacks, and value before you make an offer.',
+      },
+    ]}
+  />
+  <Footer />
+</Layout>

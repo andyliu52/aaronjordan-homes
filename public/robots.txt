@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.aaronjordan.homes/sitemap-index.xml

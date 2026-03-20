@@ -1,0 +1,44 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import CityLanding from '../../components/CityLanding.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout
+  title="Home Remodeling in Rockwall County, TX | Aaron Jordan Homes"
+  description="Expert home remodeling throughout Rockwall County, TX — kitchens, bathrooms, additions, and whole-home renovations. Aaron Jordan Homes. Call (972) 528-5668."
+  keywords="home remodeling Rockwall County TX, kitchen remodel Rockwall TX, bathroom renovation Rockwall County, home addition Rockwall TX"
+>
+  <Nav />
+  <CityLanding
+    city="Rockwall County"
+    county="Rockwall County"
+    intro="Aaron Jordan Homes provides expert remodeling and renovation services throughout all of Rockwall County — Rockwall, Heath, Fate, Royse City, McClendon-Chisholm, and beyond. Whether you're transforming a kitchen, adding a master suite, or undertaking a whole-home renovation, we bring the same level of craft and personal attention to remodels that we bring to new custom builds."
+    services={[
+      'Kitchen remodeling and renovation',
+      'Master suite and bathroom remodeling',
+      'Room additions and expansions',
+      'Whole-home renovation',
+      'Living room and open-concept conversions',
+      'Outdoor living and covered patio additions',
+      'Garage conversions and additions',
+      'Interior finish and fixture upgrades',
+    ]}
+    faqs={[
+      {
+        q: 'How much does a kitchen remodel cost in Rockwall County, TX?',
+        a: 'Kitchen remodel costs in Rockwall County typically range from $40,000–$120,000+ depending on scope, cabinet quality, countertop material, and appliance selection. We provide detailed budget framing during our initial consultation so you know exactly what to expect before committing.',
+      },
+      {
+        q: 'Do you handle permits for remodeling projects in Rockwall County?',
+        a: 'Yes, we handle all permitting for every project we undertake. Whether you\'re in the City of Rockwall, Heath, Fate, or an unincorporated area of Rockwall County, we know the local permitting requirements and manage the entire process for you.',
+      },
+      {
+        q: 'How long does a major home remodel take in Rockwall County?',
+        a: 'A kitchen remodel typically takes 6–12 weeks. A master suite addition can take 10–16 weeks. Whole-home renovations vary widely based on scope. We provide a detailed project timeline during our planning phase and stick to it.',
+      },
+    ]}
+  />
+  <Footer />
+</Layout>

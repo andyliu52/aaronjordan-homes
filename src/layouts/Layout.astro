@@ -1,0 +1,95 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  keywords?: string;
+  ogImage?: string;
+}
+
+const {
+  title = "Aaron Jordan Homes | Custom Home Builder in Rockwall County, TX",
+  description = "Aaron Jordan Homes builds luxury custom homes and remodels in Rockwall, Heath, Fate, Royse City, and greater Rockwall County, TX. 12 years of experience. D Home's Best Builder. Call (972) 528-5668.",
+  keywords,
+  ogImage = 'https://www.aaronjordan.homes/og-image.jpg',
+} = Astro.props;
+
+const canonicalURL = new URL(Astro.url.pathname, 'https://www.aaronjordan.homes');
+
+const defaultKeywords = "custom home builder Rockwall TX, luxury homes Rockwall County, home remodeling Heath TX, custom homes Fate TX, new home construction Royse City TX, McClendon-Chisholm home builder, Aaron Jordan Homes, DFW custom home builder";
+const metaKeywords = keywords || defaultKeywords;
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+  "name": "Aaron Jordan Homes",
+  "url": "https://www.aaronjordan.homes",
+  "telephone": "+19725285668",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "675 Town Square Blvd Bldg 1A Ste 200",
+    "addressLocality": "Garland",
+    "addressRegion": "TX",
+    "postalCode": "75040",
+    "addressCountry": "US"
+  },
+  "priceRange": "$$$",
+  "image": "https://www.aaronjordan.homes/og-image.jpg",
+  "description": description,
+  "foundingDate": "2014",
+  "areaServed": [
+    { "@type": "City", "name": "Rockwall", "containedInPlace": { "@type": "State", "name": "Texas" } },
+    { "@type": "City", "name": "Heath", "containedInPlace": { "@type": "State", "name": "Texas" } },
+    { "@type": "City", "name": "Fate", "containedInPlace": { "@type": "State", "name": "Texas" } },
+    { "@type": "City", "name": "Royse City", "containedInPlace": { "@type": "State", "name": "Texas" } },
+    { "@type": "City", "name": "McClendon-Chisholm", "containedInPlace": { "@type": "State", "name": "Texas" } },
+    { "@type": "AdministrativeArea", "name": "Rockwall County", "containedInPlace": { "@type": "State", "name": "Texas" } }
+  ],
+  "sameAs": []
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL.href} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL.href} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:site_name" content="Aaron Jordan Homes" />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <meta name="keywords" content={metaKeywords} />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Aaron Jordan Homes" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    </noscript>
+
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  </head>
+  <body class="bg-dark text-white overflow-x-hidden">
+    <slot />
+  </body>
+</html>

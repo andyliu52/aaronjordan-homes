@@ -1,0 +1,45 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import CityLanding from '../../components/CityLanding.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout
+  title="Custom Home Builder in Heath, TX | Aaron Jordan Homes"
+  description="Building luxury custom homes in Heath, TX. Aaron Jordan Homes serves Heath's premier lakefront and golf communities. Call (972) 528-5668."
+  keywords="custom home builder Heath TX, luxury homes Heath TX, Heath Texas builder, lakefront homes Heath TX, Golf and Yacht Club Heath"
+>
+  <Nav />
+  <CityLanding
+    city="Heath"
+    county="Rockwall County"
+    intro="Heath, TX is one of the most sought-after communities in Rockwall County — known for its estate-lot neighborhoods, proximity to Lake Ray Hubbard, and the prestigious Heath Golf & Yacht Club. Aaron Jordan Homes has built luxury custom homes throughout Heath, from gated communities to private lakefront lots."
+    neighborhoods="Heath's most prestigious addresses include the Heath Golf & Yacht Club community, Buffalo Creek, Falcon Creek, and waterfront enclaves along the Lake Ray Hubbard shoreline. We're familiar with all HOA architectural standards in these communities and have navigated their approval processes many times."
+    services={[
+      'Custom home building in Heath, TX',
+      'Lakefront and estate home construction',
+      'Heath Golf & Yacht Club community builds',
+      'Master suite and bath renovations',
+      'Kitchen remodeling and additions',
+      'Outdoor living and pool-adjacent patios',
+      'Whole-home renovation',
+      'Design consultation',
+    ]}
+    faqs={[
+      {
+        q: 'What\'s the typical cost to build a custom home in Heath, TX?',
+        a: 'Custom homes in Heath typically start around $200–$250 per square foot for quality construction, with luxury finishes and larger footprints ranging higher. We provide detailed budget framing during our discovery phase so you know exactly what to expect.',
+      },
+      {
+        q: 'Do you build in the Heath Golf & Yacht Club community?',
+        a: 'Yes. We\'re experienced with the architectural standards and HOA review process for Heath Golf & Yacht Club and other gated communities in Heath. We can help guide your design to meet community requirements while achieving the home you envision.',
+      },
+      {
+        q: 'How is building in Heath different from other Rockwall County cities?',
+        a: 'Heath tends to have larger lot sizes, more estate-scale homes, and stricter HOA design requirements — which actually plays to our strengths. We specialize in the kind of detailed, custom work that Heath neighborhoods demand.',
+      },
+    ]}
+  />
+  <Footer />
+</Layout>

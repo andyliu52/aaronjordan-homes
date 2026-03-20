@@ -1,0 +1,56 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="About Aaron Jordan | Custom Home Builder in Rockwall County, TX"
+  description="Aaron Jordan has been building luxury custom homes in Rockwall, Heath, Fate, and greater DFW since 2014. Learn about our approach, experience, and what sets us apart."
+>
+  <Nav />
+  <main class="pt-24">
+    <section class="py-20 border-b border-white/10" style="background-color: var(--color-dark-light)">
+      <div class="max-w-4xl mx-auto px-6">
+        <p class="text-sm uppercase tracking-widest mb-4 font-semibold" style="color: var(--color-brown-500)">Our Story</p>
+        <h1 class="text-4xl md:text-6xl font-bold text-white mb-6" style="font-family: var(--font-display)">Built on a Decade of Craft</h1>
+        <p class="text-xl text-white/70 leading-relaxed max-w-3xl">
+          Aaron Jordan spent 12 formative years under Rick Shipley Homes before launching Aaron Jordan Homes in 2014. That foundation shapes everything we build.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-20" style="background-color: var(--color-dark)">
+      <div class="max-w-4xl mx-auto px-6 prose max-w-none">
+        <p>
+          Before founding Aaron Jordan Homes, Aaron spent over a decade with Rick Shipley Homes — one of Dallas–Fort Worth's most respected luxury custom home builders. Those years weren't just time served; they were a master class in construction management, client relationships, subcontractor excellence, and the pursuit of quality that doesn't cut corners.
+        </p>
+        <p>
+          When Aaron launched his own firm in 2014, he brought those standards with him. Since then, Aaron Jordan Homes has built and remodeled homes across Rockwall, Heath, Fate, Royse City, McClendon-Chisholm, and greater Rockwall County — earning recognition as one of <em>D Home</em>'s Best Builders in Dallas along the way.
+        </p>
+        <h2>Our Philosophy</h2>
+        <p>
+          We believe the best home is one built around the people who will live in it — not a floor plan template, not a builder's margin, not a trend. Every project starts with listening. We want to understand how you live, what you value, what you've always wished your home could be.
+        </p>
+        <p>
+          From that first conversation through final walkthrough, Aaron is personally involved. This isn't a company that hands off your project to a project manager on day one. You'll have Aaron's direct number, his honest feedback, and his commitment to delivering what was promised.
+        </p>
+        <h2>Why Rockwall County?</h2>
+        <p>
+          Rockwall County is one of the fastest-growing, most desirable areas in the Dallas–Fort Worth Metroplex. With Lake Ray Hubbard on the doorstep, excellent Rockwall ISD schools, and a strong sense of community, it's an exceptional place to build a forever home. We know the land, the local permitting offices, the HOAs, and the best subcontractors in the county. That local knowledge is something national builders simply can't replicate.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-20 border-t border-white/10" style="background-color: var(--color-dark-light)">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold text-white mb-6" style="font-family: var(--font-display)">Ready to Meet Aaron?</h2>
+        <p class="text-white/60 mb-8">Schedule a free consultation and let's talk about your project.</p>
+        <a href="/contact" class="inline-flex items-center justify-center text-white font-semibold px-8 py-4 rounded" style="background-color: var(--color-brown-600)">
+          Book a Free Consultation
+        </a>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>

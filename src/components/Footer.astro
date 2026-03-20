@@ -1,0 +1,60 @@
+---
+const areas = [
+  { name: 'Rockwall', href: '/areas/rockwall-tx-custom-home-builder' },
+  { name: 'Heath', href: '/areas/heath-tx-custom-home-builder' },
+  { name: 'Fate', href: '/areas/fate-tx-custom-home-builder' },
+  { name: 'Royse City', href: '/areas/royse-city-tx-custom-home-builder' },
+  { name: 'McClendon-Chisholm', href: '/areas/mcclendon-chisholm-tx-custom-home-builder' },
+  { name: 'Rockwall County', href: '/areas/rockwall-county-home-remodeling' },
+];
+---
+
+<footer class="border-t border-white/10 py-16" style="background-color: var(--color-dark-light)">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid md:grid-cols-4 gap-12 mb-12">
+      <!-- Brand -->
+      <div class="md:col-span-2">
+        <img src="/images/logo.png" alt="Aaron Jordan Homes" class="h-12 w-auto mb-4" />
+        <p class="text-white/50 text-sm leading-relaxed max-w-sm">
+          Luxury custom homes and remodeling in Rockwall, Heath, Fate, Royse City, and greater Rockwall County, TX. Building since 2014.
+        </p>
+        <div class="mt-6 space-y-1">
+          <p class="text-white/60 text-sm">📞 <a href="tel:+19725285668" class="hover:text-white transition-colors">(972) 528-5668</a></p>
+          <p class="text-white/60 text-sm">📍 675 Town Square Blvd Bldg 1A Ste 200, Garland, TX 75040</p>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="text-white font-semibold text-sm uppercase tracking-wide mb-4">Company</h4>
+        <ul class="space-y-2">
+          {[
+            { label: 'About', href: '/about' },
+            { label: 'Services', href: '/services' },
+            { label: 'Portfolio', href: '/portfolio' },
+            { label: 'Process', href: '/process' },
+            { label: 'Blog', href: '/blog' },
+            { label: 'Contact', href: '/contact' },
+          ].map(link => (
+            <li><a href={link.href} class="text-white/50 hover:text-white text-sm transition-colors">{link.label}</a></li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Areas -->
+      <div>
+        <h4 class="text-white font-semibold text-sm uppercase tracking-wide mb-4">Areas We Serve</h4>
+        <ul class="space-y-2">
+          {areas.map(area => (
+            <li><a href={area.href} class="text-white/50 hover:text-white text-sm transition-colors">{area.name}, TX</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p class="text-white/30 text-sm">© {new Date().getFullYear()} Aaron Jordan Homes. All rights reserved.</p>
+      <p class="text-white/30 text-sm">Custom Home Builder · Rockwall County, TX</p>
+    </div>
+  </div>
+</footer>

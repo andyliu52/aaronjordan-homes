@@ -1,0 +1,74 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import CalendlyEmbed from '../components/CalendlyEmbed.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="Contact Aaron Jordan Homes | Schedule a Free Consultation"
+  description="Book a free consultation with Aaron Jordan Homes. Custom home builder and remodeler serving Rockwall, Heath, Fate, Royse City, and Rockwall County, TX. Call (972) 528-5668."
+>
+  <Nav />
+  <main class="pt-24">
+    <section class="py-20 border-b border-white/10" style="background-color: var(--color-dark-light)">
+      <div class="max-w-4xl mx-auto px-6">
+        <p class="text-sm uppercase tracking-widest mb-4 font-semibold" style="color: var(--color-brown-500)">Let's Talk</p>
+        <h1 class="text-4xl md:text-6xl font-bold text-white mb-6" style="font-family: var(--font-display)">Start Your Home Journey</h1>
+        <p class="text-xl text-white/70 leading-relaxed max-w-3xl">
+          Book a free 30-minute consultation. We'll discuss your vision, lot, timeline, and budget — no pressure, just an honest conversation.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact info + Calendly -->
+    <section class="py-20" style="background-color: var(--color-dark)">
+      <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-3 gap-16">
+        <!-- Contact details -->
+        <div>
+          <h2 class="text-2xl font-bold text-white mb-8" style="font-family: var(--font-display)">Contact Info</h2>
+          <div class="space-y-6">
+            <div>
+              <p class="text-xs uppercase tracking-wide text-white/40 mb-1">Phone</p>
+              <a href="tel:+19725285668" class="text-white font-semibold text-lg hover:underline" style="color: var(--color-brown-500)">(972) 528-5668</a>
+            </div>
+            <div>
+              <p class="text-xs uppercase tracking-wide text-white/40 mb-1">Address</p>
+              <p class="text-white/70">675 Town Square Blvd<br />Bldg 1A Ste 200<br />Garland, TX 75040</p>
+            </div>
+            <div>
+              <p class="text-xs uppercase tracking-wide text-white/40 mb-1">Hours</p>
+              <p class="text-white/70">Mon–Fri: 8am – 6pm</p>
+              <p class="text-white/70">Saturday: By appointment</p>
+            </div>
+          </div>
+
+          <div class="mt-10 pt-10 border-t border-white/10">
+            <h3 class="text-lg font-bold text-white mb-4" style="font-family: var(--font-display)">Areas We Serve</h3>
+            <ul class="space-y-2">
+              {[
+                ['Rockwall, TX', '/areas/rockwall-tx-custom-home-builder'],
+                ['Heath, TX', '/areas/heath-tx-custom-home-builder'],
+                ['Fate, TX', '/areas/fate-tx-custom-home-builder'],
+                ['Royse City, TX', '/areas/royse-city-tx-custom-home-builder'],
+                ['McClendon-Chisholm, TX', '/areas/mcclendon-chisholm-tx-custom-home-builder'],
+                ['Rockwall County, TX', '/areas/rockwall-county-home-remodeling'],
+              ].map(([label, href]) => (
+                <li>
+                  <a href={href} class="text-white/50 hover:text-white text-sm transition-colors">{label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <!-- Calendly widget -->
+        <div class="lg:col-span-2">
+          <h2 class="text-2xl font-bold text-white mb-8" style="font-family: var(--font-display)">Schedule a Free Consultation</h2>
+          <CalendlyEmbed />
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>

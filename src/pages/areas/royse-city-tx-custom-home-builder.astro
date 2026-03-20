@@ -1,0 +1,45 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import CityLanding from '../../components/CityLanding.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout
+  title="Custom Home Builder in Royse City, TX | Aaron Jordan Homes"
+  description="Building custom homes in Royse City, TX. Aaron Jordan Homes brings luxury craftsmanship to Royse City's growing communities. Call (972) 528-5668."
+  keywords="custom home builder Royse City TX, new homes Royse City Texas, Royse City TX builder, Rockwall County homes Royse City"
+>
+  <Nav />
+  <CityLanding
+    city="Royse City"
+    county="Rockwall County"
+    intro="Royse City, TX offers the rare combination of small-town character, larger lot sizes, and quick access to the I-30 corridor connecting you to Dallas and the broader Metroplex. As Rockwall County continues to grow eastward, Royse City is becoming an increasingly attractive destination for families seeking more land, lower land costs, and custom homes built to last. Aaron Jordan Homes builds throughout Royse City."
+    neighborhoods="Royse City has a mix of rural acreage lots, newer subdivisions along TX-66, and established neighborhoods near the historic downtown. We've built on everything from large rural tracts to HOA-governed communities in Royse City and help clients evaluate which lot type best suits their lifestyle and budget."
+    services={[
+      'Custom home building in Royse City, TX',
+      'Acreage and rural custom homes',
+      'New construction in Royse City subdivisions',
+      'Kitchen and bathroom remodeling',
+      'Home additions',
+      'Outdoor living spaces',
+      'Design consultation',
+      'Lot and land evaluation',
+    ]}
+    faqs={[
+      {
+        q: 'Is Royse City a good place to build a custom home in Rockwall County?',
+        a: 'Royse City is an excellent choice for buyers who want more lot size and lower land cost than Rockwall or Heath while staying within Rockwall County. Rockwall ISD serves many Royse City addresses, and the city is growing rapidly with quality infrastructure.',
+      },
+      {
+        q: 'Can I build on a larger acreage lot in Royse City?',
+        a: 'Yes — Royse City has more rural and semi-rural acreage available than the more developed parts of Rockwall County. Aaron has experience building custom homes on 1–5 acre lots in Royse City and can advise on well/septic, grading, and site prep considerations.',
+      },
+      {
+        q: 'How long does permitting take in Royse City, TX?',
+        a: 'Royse City permitting is generally straightforward and efficient. For new custom homes, plan for 4–8 weeks for permit approval. We handle all permit applications and coordination with the city on your behalf.',
+      },
+    ]}
+  />
+  <Footer />
+</Layout>

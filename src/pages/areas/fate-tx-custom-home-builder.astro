@@ -1,0 +1,45 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import CityLanding from '../../components/CityLanding.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<Layout
+  title="Custom Home Builder in Fate, TX | Aaron Jordan Homes"
+  description="New custom home construction in Fate, TX. Aaron Jordan Homes builds in Fate's fastest-growing master-planned communities. Call (972) 528-5668."
+  keywords="custom home builder Fate TX, new homes Fate Texas, Fate TX builder, master planned community Fate TX, Woodcreek Fate TX homes"
+>
+  <Nav />
+  <CityLanding
+    city="Fate"
+    county="Rockwall County"
+    intro="Fate, TX is one of the fastest-growing cities in Rockwall County and all of Texas — and for good reason. With excellent schools, proximity to I-30, and a wave of master-planned communities bringing new residents from across DFW, Fate is becoming the region's premier destination for new custom home construction. Aaron Jordan Homes builds in Fate's newest and most desirable neighborhoods."
+    neighborhoods="Fate's major communities include Woodcreek, Villas of Woodcreek, Liberty at Woodcreek, and newer developments along the SH-66 corridor. We're well-versed in each community's builder requirements and lot standards, and we help clients navigate HOA design approvals from day one."
+    services={[
+      'Custom home building in Fate, TX',
+      'New construction in master-planned communities',
+      'Spec-to-custom home upgrades',
+      'Kitchen and bathroom remodeling',
+      'Room additions',
+      'Outdoor living and covered patios',
+      'Design consultation',
+      'Lot evaluation and selection support',
+    ]}
+    faqs={[
+      {
+        q: 'Can I build a fully custom home in Fate\'s master-planned communities?',
+        a: 'Yes, though the level of customization varies by community. Some Fate neighborhoods allow custom builders; others have builder lists. Aaron knows which communities offer the most flexibility and can help you find the right lot for a true custom build.',
+      },
+      {
+        q: 'How quickly are new homes being built in Fate, TX right now?',
+        a: 'Fate is booming — demand is high and permit timelines with the City of Fate are generally efficient compared to larger DFW cities. We typically see custom homes in Fate complete in 9–12 months from design finalization.',
+      },
+      {
+        q: 'What schools serve the Fate, TX area?',
+        a: 'Fate is served primarily by Rockwall ISD — one of the highest-rated school districts in Texas. Most Fate communities feed into Rockwall-Heath High School, Heath Middle School, and Celia Hays Elementary, among others.',
+      },
+    ]}
+  />
+  <Footer />
+</Layout>

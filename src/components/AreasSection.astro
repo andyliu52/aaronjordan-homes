@@ -1,0 +1,34 @@
+---
+const cities = [
+  { name: 'Rockwall', href: '/areas/rockwall-tx-custom-home-builder', description: 'Custom homes and remodeling in Rockwall, TX — the county seat on Lake Ray Hubbard.' },
+  { name: 'Heath', href: '/areas/heath-tx-custom-home-builder', description: 'Luxury custom builds in Heath\'s premier neighborhoods and lakefront communities.' },
+  { name: 'Fate', href: '/areas/fate-tx-custom-home-builder', description: 'New custom home construction in Fate\'s fast-growing master-planned communities.' },
+  { name: 'Royse City', href: '/areas/royse-city-tx-custom-home-builder', description: 'Building custom homes in Royse City with small-town character and DFW access.' },
+  { name: 'McClendon-Chisholm', href: '/areas/mcclendon-chisholm-tx-custom-home-builder', description: 'Custom estate homes in the quiet, rural charm of McClendon-Chisholm.' },
+  { name: 'Rockwall County', href: '/areas/rockwall-county-home-remodeling', description: 'Home remodeling services across all of Rockwall County, TX.' },
+];
+---
+
+<section class="py-24" style="background-color: var(--color-dark)">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <p class="text-sm uppercase tracking-widest mb-4 font-semibold" style="color: var(--color-brown-500)">Service Area</p>
+      <h2 class="text-4xl md:text-5xl font-bold text-white mb-4" style="font-family: var(--font-display)">Areas We Build</h2>
+      <p class="text-white/60 max-w-xl mx-auto">We serve all of Rockwall County and surrounding areas. Click your city to learn more about building in your neighborhood.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {cities.map(city => (
+        <a
+          href={city.href}
+          class="group rounded-2xl p-6 border border-white/10 hover:border-white/30 transition-all"
+          style="background-color: var(--color-dark-light)"
+        >
+          <h3 class="text-xl font-bold text-white mb-2 group-hover:underline" style="font-family: var(--font-display)">{city.name}, TX</h3>
+          <p class="text-white/50 text-sm leading-relaxed">{city.description}</p>
+          <p class="mt-4 text-xs font-semibold uppercase tracking-wide" style="color: var(--color-brown-500)">Learn More →</p>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
